@@ -132,3 +132,13 @@ Functional prototype developed and tested using synthetic data. It is not connec
 
 !\[Business Insights](screenshots/dashboard-overview\_4.png)
 
+## 🚀 Live Dashboard
+
+**Explore the POS Intelligence Dashboard here:**
+
+[Launch POS Intelligence Dashboard](https://pos-intelligence-dashboard-gkvvmry5vn6bffugdgxej9.streamlit.app/)
+
+The dashboard provides interactive insights into transaction performance, terminal activity, merchant segmentation, and business performance.
+
+*Note: This project uses synthetic data for demonstration purposes.*  X
+
