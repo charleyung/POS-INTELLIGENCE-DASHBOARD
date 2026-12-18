@@ -112,25 +112,28 @@ Functional prototype developed and tested using synthetic data. It is not connec
 
 \### 1. Executive Dashboard Overview
 
-!\[Dashboard Overview](screenshots/dashboard-overview.png)
+
+![Dashboard Overview](screenshots/dashboard-overview.png)
 
 
 
 \### 2. Transaction Performance
 
-!\[Transaction Performance](screenshots/dashboard-overview\_2.png)
+![Transaction Performance](screenshots/dashboard-overview_2.png)
 
 
 
 \### 3. Terminal Segmentation
 
-!\[Terminal Segmentation](screenshots/dashboard-overview\_3.png)
+![Terminal Performance](screenshots/dashboard-overview_3.png)
 
 
 
-\### 4. Business Insights
+\### 4. Business Insights## 📸 Dashboard Screenshots
 
-!\[Business Insights](screenshots/dashboard-overview\_4.png)
+![Business Insights](screenshots/dashboard-overview_4.png)
+
+
 
 ## 🚀 Live Dashboard
 
